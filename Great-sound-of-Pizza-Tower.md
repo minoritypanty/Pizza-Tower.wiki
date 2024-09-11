@@ -1,0 +1,6 @@
+# Welcome to the Pizza-Tower!
+Pizza Tower may be inspired by classic platform games, but it is more than just a nostalgia trip. It improves, refines, evolves, and nearly perfects this unique platforming genre. It's a rare tribute that outperforms the things that inspired it, and I believe you should try it.
+
+The sound design is superb. Each sound effect corresponds to a specific activity in a natural and enjoyable manner. Whether it's striking walls, tossing foes, or ringing The Gustavo & Brick (the mouse) Hour, there's always something interesting to hear. At this point, Peppino's classic boss fight cry is permanently imprinted on my head, and I couldn't be happier.
+
+The music, however, is the true crown jewel of the [pizza tower](https://pizzatowergame.io/) sound. The soundtrack, which features some of the best tunes I've ever heard in a video game, has kept me going back even when I'm not near my computer. I've lost count of how many times I've strolled to class to the tune of "Cold Spaghetti," and if I'm ever late, "It's Pizza Time!" will help me get there faster.
