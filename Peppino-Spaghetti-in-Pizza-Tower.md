@@ -1,0 +1,3 @@
+In [pizza tower](https://pizzatowergame.io/), a platformer game reminiscent to Wario Land, we must sprint and destroy everything in order to save Peppino's pizza.
+
+Peppino Spaghetti, poor guy, only wants to get a job. The mustachioed restaurateur at last got his big break: a classy Italian eatery where he can cook sizzling plates of pasta and sauce and create pizzas. But instead, the Pizza Tower is about to open, posing a danger to Peppino's little, impoverished eatery and giving us a foothold (a chicken, wonderful broth). The last word hasn't been said yet, though, since Peppino isn't about to give up and, furious as his sauce, has decided to construct a tiny portion of the tower. It will be a lot of fun to assist him in this 2D platformer with a strong 90s vibe.
